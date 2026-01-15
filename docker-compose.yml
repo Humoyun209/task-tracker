@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    container_name: task-tracker
+    ports:
+      - "3030:8080"
+    volumes:
+      - .:/app
+    environment:
+      - DEBUG=1
